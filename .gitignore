@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+models/*.pkl
+data/*.csv
+data/*.json
+.env
+.venv/
+venv/
+*.ipynb_checkpoints/
